@@ -1,0 +1,156 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Aqua Medic Controller hinzufügen",
+        "data": {
+          "host": "IPv4-Adresse"
+        },
+        "data_description": {
+          "host": "Lokale IPv4-Adresse des Controllers."
+        }
+      }
+    },
+    "error": {
+      "invalid_ip": "Bitte eine gültige IPv4-Adresse eingeben.",
+      "invalid_auth": "Der Controller hat die Anmeldung abgelehnt.",
+      "unsupported_controller": "Der Product Key des Controllers wird nicht unterstützt.",
+      "invalid_response": "Der Controller hat unerwartete Daten gesendet.",
+      "cannot_connect": "Der Controller konnte nicht erfolgreich abgefragt werden."
+    },
+    "abort": {
+      "already_configured": "Diese IP-Adresse ist bereits eingerichtet."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "setpoint": {
+        "name": "Pumpen-Sollleistung"
+      },
+      "last_communication": {
+        "name": "Letzte erfolgreiche Kommunikation"
+      },
+      "dosing_program_1": {
+        "name": "Kanal 1 Dosierprogramm"
+      },
+      "dosing_program_2": {
+        "name": "Kanal 2 Dosierprogramm"
+      },
+      "dosing_program_3": {
+        "name": "Kanal 3 Dosierprogramm"
+      },
+      "calibration_channel": {
+        "name": "Kalibrierkanal"
+      },
+      "calibration_volume": {
+        "name": "Gemeldete Kalibriermenge"
+      },
+      "calibration_duration": {
+        "name": "Gemeldete Kalibrierdauer"
+      }
+    },
+    "binary_sensor": {
+      "connectivity": {
+        "name": "Controller-Erreichbarkeit"
+      },
+      "timer_1": {
+        "name": "Timer Kanal 1"
+      },
+      "timer_2": {
+        "name": "Timer Kanal 2"
+      },
+      "timer_3": {
+        "name": "Timer Kanal 3"
+      },
+      "manual_channel_3": {
+        "name": "Kanal 3 manuelle Dosierung"
+      },
+      "manual_channel_1": {
+        "name": "Kanal 1 manuelle Dosierung"
+      },
+      "manual_channel_2": {
+        "name": "Kanal 2 manuelle Dosierung"
+      }
+    },
+    "switch": {
+      "power": {
+        "name": "Pumpe"
+      },
+      "device_power": {
+        "name": "Dosiergerät"
+      },
+      "manual_channel_3": {
+        "name": "Kanal 3 manuell dosieren"
+      },
+      "manual_channel_1": {
+        "name": "Kanal 1 manuell dosieren"
+      },
+      "manual_channel_2": {
+        "name": "Kanal 2 manuell dosieren"
+      },
+      "calibration_run": {
+        "name": "Kalibrierlauf"
+      }
+    },
+    "number": {
+      "output": {
+        "name": "Leistung einstellen"
+      },
+      "interval_1": {
+        "name": "Kanal 1 Intervall"
+      },
+      "interval_2": {
+        "name": "Kanal 2 Intervall"
+      },
+      "interval_3": {
+        "name": "Kanal 3 Intervall"
+      },
+      "schedule_slot_1": {
+        "name": "Kanal 1 Programmplatz"
+      },
+      "schedule_slot_2": {
+        "name": "Kanal 2 Programmplatz"
+      },
+      "schedule_slot_3": {
+        "name": "Kanal 3 Programmplatz"
+      },
+      "schedule_amount_1": {
+        "name": "Kanal 1 Dosiermenge"
+      },
+      "schedule_amount_2": {
+        "name": "Kanal 2 Dosiermenge"
+      },
+      "schedule_amount_3": {
+        "name": "Kanal 3 Dosiermenge"
+      },
+      "calibration_channel_setting": {
+        "name": "Kalibrierkanal auswählen"
+      },
+      "calibration_volume_setting": {
+        "name": "Kalibrier-Referenzmenge einstellen"
+      }
+    },
+    "time": {
+      "schedule_time_1": {
+        "name": "Kanal 1 Dosierzeit"
+      },
+      "schedule_time_2": {
+        "name": "Kanal 2 Dosierzeit"
+      },
+      "schedule_time_3": {
+        "name": "Kanal 3 Dosierzeit"
+      }
+    },
+    "button": {
+      "schedule_save_1": {
+        "name": "Kanal 1 Dosiertermin speichern"
+      },
+      "schedule_save_2": {
+        "name": "Kanal 2 Dosiertermin speichern"
+      },
+      "schedule_save_3": {
+        "name": "Kanal 3 Dosiertermin speichern"
+      }
+    }
+  }
+}

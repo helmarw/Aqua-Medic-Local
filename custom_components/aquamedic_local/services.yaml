@@ -1,0 +1,43 @@
+set_dosing_slot:
+  name: ReefDoser-Dosiertermin ändern
+  description: Speichert eine Uhrzeit und Dosiermenge in einem einzelnen Programmeintrag.
+  fields:
+    device_id:
+      name: ReefDoser
+      required: true
+      selector:
+        device:
+          filter:
+            - integration: aquamedic_local
+    channel:
+      name: Kanal
+      required: true
+      selector:
+        number:
+          min: 1
+          max: 3
+          mode: box
+    slot:
+      name: Programmplatz
+      description: Eintrag 1 bis 24. Vorhandene Platznummern stehen im Sensorattribut schedule.
+      required: true
+      selector:
+        number:
+          min: 1
+          max: 24
+          mode: box
+    time:
+      name: Uhrzeit
+      required: true
+      selector:
+        time:
+    amount_ml:
+      name: Dosiermenge
+      description: Ganze Milliliter. 0 leert den ausgewählten Platz.
+      required: true
+      selector:
+        number:
+          min: 0
+          max: 65535
+          mode: box
+          unit_of_measurement: mL
